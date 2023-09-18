@@ -2,11 +2,12 @@ Follow the below instructions to compile and run a basic Project Chrono project 
 
 This project will build and then run dropping a group of DEM particles and then hit them with a spherical projectile.
 
-<figure><img src="../../.gitbook/assets/Example2.png" alt=""><figcaption><p>Snapshot from Example 2 rendering in Paraview</p></figcaption></figure>
+
+![Snapshot from DEM GPU Rendering in Paraview](https://github.com/Concrete-Chrono-Development/chrono-concrete/blob/25860a0f4b6b4f9438b431c6f7fa430793d39ec8/wiki/images/gpuDEM.png)
 
 
 
-<summary>Step 1: Create a Working Directory</summary>
+## Step 1: Create a Working Directory
 
 Create a directory for all of your developments and testing if one does not already exist. Remember, no files/folders should be created or changed at the top-most '/projects/p31861' directory.
 
@@ -18,7 +19,7 @@ Create a directory for all of your developments and testing if one does not alre
 
 
 
-<summary>Step 2: Copy the Example Project </summary>
+## Step 2: Copy the Example Project
 
 Copy the example project directory and files to your working directory
 
@@ -34,7 +35,7 @@ cp -R /projects/p31861/ExampleProjects/exampleProject2 /projects/p31861/Users/La
 
 
 
-<summary>Step 3: Compile and Run Project</summary>
+## Step 3: Compile and Run Project
 
 In your SSH client navigate to the **exampleProject2** directory and run the following command to submit make job
 
