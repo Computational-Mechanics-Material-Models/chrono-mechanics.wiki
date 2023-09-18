@@ -2,7 +2,7 @@ Follow the below instructions to compile and run a basic Project Chrono project 
 
 This project will build and then run a wave tank of particles.
 
-<figure><img src="../../.gitbook/assets/particles.JPG" alt=""><figcaption><p>Snapshot from Example 1 rendering in Paraview</p></figcaption></figure>
+![Snapshot from DEM CPU Rendering in Paraview](wiki/images/cpuDEM.jpg)
 
 ## Step 1: Create a Working Directory
 
