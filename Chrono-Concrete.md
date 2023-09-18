@@ -1,5 +1,3 @@
-# Chrono Concrete
-
 &#x20;[![BSD License](http://www.projectchrono.org/assets/logos/chrono-bsd.svg)](LICENSE)
 
 This is a GitLab repository for the development and implementation of concrete modeling codes in the [Project Chrono](https://www.projectchrono.org) software. The repository and wiki are in development and may be incomplete or include mistakes.
