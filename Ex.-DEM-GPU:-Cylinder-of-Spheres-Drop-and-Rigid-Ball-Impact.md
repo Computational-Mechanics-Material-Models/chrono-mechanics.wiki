@@ -4,7 +4,7 @@ This project will build and then run dropping a group of DEM particles and then 
 
 <figure><img src="../../.gitbook/assets/Example2.png" alt=""><figcaption><p>Snapshot from Example 2 rendering in Paraview</p></figcaption></figure>
 
-<details>
+
 
 <summary>Step 1: Create a Working Directory</summary>
 
@@ -14,9 +14,9 @@ Create a directory for all of your developments and testing if one does not alre
 * Right click in the folder and select **Create Directory and Enter It**
 * Name the folder **workdir**
 
-</details>
 
-<details>
+
+
 
 <summary>Step 2: Copy the Example Project </summary>
 
@@ -30,9 +30,9 @@ cp -R /projects/p31861/ExampleProjects/exampleProject2 /projects/p31861/Users/La
 
 * Navigate to the newly copied 'exampleProject2Make.sh' and 'exampleProject2Submit.sh' files in FileZilla and double-click on each to edit. Change all instances of **LastnameFirstname** in the files to your appropriate directory name and save/upload edited file back to Quest
 
-</details>
 
-<details>
+
+
 
 <summary>Step 3: Compile and Run Project</summary>
 
@@ -52,4 +52,4 @@ After the job is complete, the **outdir** folder should contain a set of vtk fil
 
 _**Helpful Hint:** Reminder that the command 'squeue -u NetID' (with NetID swapped for your NetID) can be used to check the status of a job._
 
-</details>
+
