@@ -1,0 +1,56 @@
+Follow the below instructions to compile and run a basic Project Chrono project on Quest. These instructions assume that you have a Northwestern **NetID** and access to the group project allocation **p31861**.&#x20;
+
+This project will build and then run dropping a group of SPH particles and then hit them with a spherical projectile.
+
+
+![Snapshot from DEM GPU Rendering in Paraview](https://github.com/Concrete-Chrono-Development/chrono-concrete/blob/25860a0f4b6b4f9438b431c6f7fa430793d39ec8/wiki/images/gpuDEM.png)
+
+
+
+## Step 1: Create a Working Directory
+
+Create a directory for all of your developments and testing if one does not already exist. Remember, no files/folders should be created or changed at the top-most '/projects/p31861' directory.
+
+* Within FileZilla, enter your user directory folder&#x20;
+* Right click in the folder and select **Create Directory and Enter It**
+* Name the folder **workdir**
+
+
+
+
+
+## Step 2: Copy the Example Project
+
+Copy the example project directory and files to your working directory
+
+* Copy example project directory to your working directory, being sure to replace **LastnameFirstname** with your correct directory name&#x20;
+
+```
+cp -R /projects/p31861/ExampleProjects/exampleProject3 /projects/p31861/Users/LastnameFirstname/workdir 
+```
+
+* Navigate to the newly copied 'exampleProject3Make.sh' and 'exampleProject3Submit.sh' files in FileZilla and double-click on each to edit. Change all instances of **LastnameFirstname** in the files to your appropriate directory name and save/upload edited file back to Quest
+
+
+
+
+
+## Step 3: Compile and Run Project
+
+In your SSH client navigate to the **exampleProject3** directory and run the following command to submit make job
+
+```
+sbatch exampleProject3Make.sh
+```
+
+When the job is complete, a build directory should have been created and inside will be an executable for your project. To run the executable, run the following command to submit run job
+
+```
+sbatch exampleProject3Submit.sh
+```
+
+After the job is complete, the output folder should contain a set of csv files.
+
+_**Helpful Hint:** Reminder that the command 'squeue -u NetID' (with NetID swapped for your NetID) can be used to check the status of a job._
+
+
