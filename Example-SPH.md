@@ -1,10 +1,6 @@
 Follow the below instructions to compile and run a basic Project Chrono project on Quest. These instructions assume that you have a Northwestern **NetID** and access to the group project allocation **p31861**.&#x20;
 
-This project will build and then run dropping a group of SPH particles and then hit them with a spherical projectile.
-
-
-![Snapshot from DEM GPU Rendering in Paraview](https://github.com/Concrete-Chrono-Development/chrono-concrete/blob/25860a0f4b6b4f9438b431c6f7fa430793d39ec8/wiki/images/gpuDEM.png)
-
+This project will build and then run dropping a slump cone made of SPH particles.
 
 
 ## Step 1: Create a Working Directory
